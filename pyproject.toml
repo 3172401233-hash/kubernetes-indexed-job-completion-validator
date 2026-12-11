@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "indexed-job-completion-validator"
+version = "0.1.0"
+description = "Generation-fenced Indexed Job completion, idempotent effect and finalizer validator"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Feedback Task Agent" }]
+dependencies = []
+
+[tool.setuptools]
+packages = ["indexed_job_completion_validator"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[tool.unittest]
+start-directory = "tests"
